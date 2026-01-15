@@ -1,0 +1,15 @@
+/* Container that the entire UI is in. */
+.appContainer {
+    display : grid;
+    /* grid-template-columns : 150px 1fr 240px; */
+    grid-template-rows : 100px auto 50px;
+    width : 99vw;
+    height : 65vw;
+}
+
+.centerArea{
+    background-color: darkgray;
+}
+
+
+
